@@ -1,10 +1,11 @@
 ## Interface: 16001
 ## Title: |cff40b0ffMana|rHeal
+## Author: Audron
+## Version: 1.0.0
 ## Notes: Shows your healer's mana bar in dungeons, and when they are drinking.
 ## Notes-frFR: Affiche la barre de mana de votre soigneur en donjon, et quand il boit.
-## Author: aburlot
-## Version: 1.0.0
-## IconTexture: Interface\Icons\INV_Drink_07
+## IconTexture: Interface\AddOns\ManaHeal\Media\Logo
+## X-License: MIT
 ## SavedVariables: ManaHealDB
 
 Core.lua
